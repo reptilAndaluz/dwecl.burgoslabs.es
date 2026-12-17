@@ -17,25 +17,21 @@ describe("invertirTexto", () => {
   });
 
   it("devuelve una cadena vacía al invertir una cadena vacía", () => {
-    // TODO: escribe la aserción con expect.
-    throw new Error("TODO: completa el test de cadena vacía");
+    expect(invertirTexto("")).toBe("");
   });
 
   it("invierte una frase conservando los espacios", () => {
-    // TODO: comprueba el resultado de invertir "uno dos".
-    throw new Error("TODO: completa el test de la frase");
+    expect(invertirTexto("uno dos")).toBe("sod onu");
   });
 });
 
 describe("calcularPromedio", () => {
   it("calcula el promedio de una lista de números", () => {
-    // TODO: el promedio de [7, 8, 9] es 8.
-    throw new Error("TODO: completa el test del promedio");
+    expect(calcularPromedio([7, 8, 9])).toBe(8);
   });
 
   it("devuelve 0 cuando la lista está vacía", () => {
-    // TODO: comprueba el caso borde.
-    throw new Error("TODO: completa el test de la lista vacía");
+    expect(calcularPromedio([])).toBe(0);
   });
 });
 
@@ -45,7 +41,6 @@ describe("contarPalabras", () => {
   });
 
   it("ignora espacios repetidos y espacios al inicio o al final", () => {
-    // TODO: comprueba "  aprender   a   testear  " (3 palabras).
-    throw new Error("TODO: completa el test de espacios repetidos");
+    expect(contarPalabras("  aprender   a   testear  ")).toBe(3);
   });
 });
