@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  const THEME_KEY = 'portfolio-theme';
+  const THEME_KEY = 'dwecl-theme';
   const toggleBtn = document.getElementById('theme-toggle-btn');
   const menu = document.getElementById('theme-dropdown-menu');
   const activeIcon = document.getElementById('theme-active-icon');
@@ -143,32 +143,6 @@
       }
     });
   }
-
-  // Botón de copiado rápido de correo electrónico con feedback accesible
-  document.querySelectorAll('[data-copy-email]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var email = btn.getAttribute('data-copy-email');
-      var labelEl = btn.querySelector('.copy-email-label');
-      if (!email || !navigator.clipboard || !navigator.clipboard.writeText) return;
-
-      navigator.clipboard
-        .writeText(email)
-        .then(function () {
-          btn.classList.add('copied');
-          if (labelEl) {
-            labelEl.textContent = '¡Correo copiado!';
-          }
-          announceStatus('Correo ' + email + ' copiado al portapapeles.');
-          setTimeout(function () {
-            btn.classList.remove('copied');
-            if (labelEl) {
-              labelEl.textContent = 'Copiar correo';
-            }
-          }, 2000);
-        })
-        .catch(function () {});
-    });
-  });
 
   // Scroll spy para resaltar la sección activa en la barra de navegación
   (function initScrollSpy() {

@@ -9,12 +9,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="assets/css/portfolio.css">
+  <link rel="stylesheet" href="assets/css/dwecl.css">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <script>
     (function() {
       try {
-        var saved = localStorage.getItem('portfolio-theme') || 'system';
+        var saved = localStorage.getItem('dwecl-theme') || localStorage.getItem('portfolio-theme') || 'system';
         var resolved = saved;
         if (saved === 'system') {
           resolved = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
@@ -25,6 +25,7 @@
   </script>
 </head>
 <body id="top">
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
   <!-- Floating Pill Navbar -->
   <header class="header-wrapper">
@@ -64,7 +65,7 @@
   <div id="theme-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
   <!-- Contenedor Principal (max-w-4xl) -->
-  <main class="container">
+  <main class="container" id="main-content" tabindex="-1">
 
     <!-- Hero Header DWECL -->
     <section class="hero-section" style="padding-bottom: 3rem;">
@@ -512,6 +513,6 @@
 
   </main>
 
-  <script src="assets/js/portfolio.js" defer></script>
+  <script src="assets/js/dwecl.js" defer></script>
 </body>
 </html>

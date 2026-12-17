@@ -9,12 +9,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="../assets/css/portfolio.css">
+  <link rel="stylesheet" href="../assets/css/dwecl.css">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <script>
     (function() {
       try {
-        var saved = localStorage.getItem('portfolio-theme') || 'system';
+        var saved = localStorage.getItem('dwecl-theme') || localStorage.getItem('portfolio-theme') || 'system';
         var resolved = saved;
         if (saved === 'system') {
           resolved = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
@@ -673,7 +673,7 @@ npm run test:watch</code></pre>
 
   </main>
 
-  <script src="../assets/js/portfolio.js" defer></script>
+  <script src="../assets/js/dwecl.js" defer></script>
   <script>
     (function() {
       'use strict';
