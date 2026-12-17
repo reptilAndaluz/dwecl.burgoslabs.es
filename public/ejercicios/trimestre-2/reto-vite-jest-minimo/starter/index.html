@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Laboratorio de pruebas con Vite, Vitest y Jest para fundamentos de JavaScript."
+    />
+    <title>Laboratorio de pruebas · Vite + Vitest + Jest</title>
+  </head>
+  <body>
+    <div class="app">
+      <header class="cabecera">
+        <span class="eyebrow">Fundamentos JS · Laboratorio de pruebas</span>
+        <h1>Pruebas que hablan por ti</h1>
+        <p class="subtitulo">
+          Un proyecto Vite mínimo para aprender a comprobar funciones puras y
+          comportamiento del DOM con Vitest y Jest.
+        </p>
+        <div class="insignias">
+          <span class="insignia">Vite 6</span>
+          <span class="insignia">Vitest 3</span>
+          <span class="insignia">Jest 30</span>
+          <span class="insignia">jsdom</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="panel" aria-labelledby="titulo-resultados">
+          <div class="panel-cabecera">
+            <div>
+              <h2 id="titulo-resultados">Utilidades verificadas</h2>
+              <p class="panel-descripcion">
+                Resultados calculados por <code>src/utilidades.js</code>.
+              </p>
+            </div>
+            <span class="chip chip-ok">5 funciones</span>
+          </div>
+          <div id="resultados" class="rejilla-resultados"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="titulo-tareas">
+          <div class="panel-cabecera">
+            <div>
+              <h2 id="titulo-tareas">Lista de tareas</h2>
+              <p class="panel-descripcion">
+                Renderizada por <code>src/dom.js</code> y comprobada con jsdom.
+              </p>
+            </div>
+            <span class="chip">DOM</span>
+          </div>
+
+          <form id="form-tarea" class="formulario" autocomplete="off">
+            <label class="sr-only" for="nueva-tarea">Nueva tarea</label>
+            <input
+              id="nueva-tarea"
+              name="tarea"
+              type="text"
+              placeholder="Escribe una tarea y pulsa Añadir"
+              maxlength="60"
+            />
+            <button type="submit">Añadir</button>
+          </form>
+
+          <div id="tareas"></div>
+        </section>
+      </main>
+
+      <footer class="pie">
+        <span>Reto Vite + Jest + Vitest</span>
+        <span class="pie-separador" aria-hidden="true">·</span>
+        <span>Documentación para alumnado y profesorado</span>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
