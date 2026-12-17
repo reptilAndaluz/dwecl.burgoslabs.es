@@ -11,7 +11,11 @@
     "format": "prettier --write ."
   },
   "jest": {
-    "testEnvironment": "node"
+    "testEnvironment": "node",
+    "testPathIgnorePatterns": [
+      "/node_modules/",
+      "<rootDir>/public/ejercicios/trimestre-2/reto-vite-jest-minimo/"
+    ]
   },
   "devDependencies": {
     "eslint": "^8.57.0",
