@@ -1016,10 +1016,13 @@
     } catch (err) {
       if (state.owner === "reptilAndaluz" && state.repo === "dwecl.burgoslabs.es") {
         state.tree = getLocalTreeFallback();
-        analyzeProjects();
-        renderProjects();
         const params = new URLSearchParams(window.location.search);
         const targetFile = params.get("f") || params.get("file");
+        if (targetFile && !state.tree.some(function(f) { return f.path === targetFile; })) {
+          state.tree.push({ path: targetFile, size: 1000, type: "blob" });
+        }
+        analyzeProjects();
+        renderProjects();
         if (targetFile) {
           const found = state.tree.find(function(f) { return f.path === targetFile; });
           if (found) {
